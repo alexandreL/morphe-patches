@@ -1,6 +1,7 @@
 package app.whm.privacy
 
-import app.morphe.patcher.patch.resourcePatch
+import app.morphe.patcher.patch.document
+import app.morphe.patcher.patch.patch
 import app.whm.shared.Constants.COMPATIBILITY_WHM
 import org.w3c.dom.Document
 import org.w3c.dom.Element
@@ -40,7 +41,7 @@ private fun Document.setMetaData(name: String, value: String) {
  * Facebook de `facebook_app_events`) sont traités par les patches bytecode associés.
  */
 @Suppress("unused")
-val trackingConfigPatch = resourcePatch(
+val trackingConfigPatch = patch(
     name = "Disable tracking defaults",
     description = "Désactive Firebase Analytics, Crashlytics et les events Facebook par défaut, " +
         "et retire la permission AD_ID.",

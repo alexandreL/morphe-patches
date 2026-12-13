@@ -2,7 +2,7 @@ package app.whm.onboarding
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 import app.whm.shared.Constants.COMPATIBILITY_WHM
 
 /**
@@ -18,7 +18,7 @@ object WhmApplicationOnCreateFingerprint : Fingerprint(
 )
 
 @Suppress("unused")
-val skipOnboardingPatch = bytecodePatch(
+val skipOnboardingPatch = patch(
     name = "Skip onboarding",
     description = "Marque l'introduction sécurité, les demandes Health Connect et les " +
         "notifications comme déjà faites, pour ne plus les revoir à chaque installation.",

@@ -1,7 +1,7 @@
 package app.whm.privacy
 
 import app.morphe.patcher.Fingerprint
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.returnEarly
 import app.whm.shared.Constants.COMPATIBILITY_WHM
 
@@ -69,7 +69,7 @@ object FbLogPushNotificationAction : Fingerprint(
 )
 
 @Suppress("unused")
-val disableFacebookEventsPatch = bytecodePatch(
+val disableFacebookEventsPatch = patch(
     name = "Disable Facebook app events",
     description = "Neutralise l'envoi des events applicatifs vers le SDK Facebook.",
     default = true

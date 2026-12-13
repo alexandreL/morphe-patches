@@ -3,7 +3,7 @@ package app.whm.pairip
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.methodCall
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 import app.whm.shared.Constants.COMPATIBILITY_WHM
 
 /**
@@ -33,7 +33,7 @@ object PairIpAttachBaseContextFingerprint : Fingerprint(
 )
 
 @Suppress("unused")
-val removePairIpPatch = bytecodePatch(
+val removePairIpPatch = patch(
     name = "Remove PairIP license check",
     description = "Désactive le contrôle de licence PairIP qui ferme l'application " +
         "lorsqu'elle n'est pas installée par le Play Store."

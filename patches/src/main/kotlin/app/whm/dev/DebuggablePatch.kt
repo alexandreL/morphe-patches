@@ -1,6 +1,7 @@
 package app.whm.dev
 
-import app.morphe.patcher.patch.resourcePatch
+import app.morphe.patcher.patch.document
+import app.morphe.patcher.patch.patch
 import app.whm.shared.Constants.COMPATIBILITY_WHM
 import org.w3c.dom.Element
 
@@ -11,7 +12,7 @@ import org.w3c.dom.Element
  * `default = false` : il n'est jamais appliqué par défaut dans un bundle de release.
  */
 @Suppress("unused")
-val debuggablePatch = resourcePatch(
+val debuggablePatch = patch(
     name = "Make app debuggable (dev)",
     description = "Active android:debuggable pour inspecter les données locales avec run-as. " +
         "À réserver au debug, ne pas publier.",

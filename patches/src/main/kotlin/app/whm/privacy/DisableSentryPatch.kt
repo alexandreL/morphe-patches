@@ -1,7 +1,7 @@
 package app.whm.privacy
 
 import app.morphe.patcher.Fingerprint
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.returnEarly
 import app.whm.shared.Constants.COMPATIBILITY_WHM
 
@@ -25,7 +25,7 @@ object SentryAndroidInitFingerprint : Fingerprint(
 )
 
 @Suppress("unused")
-val disableSentryPatch = bytecodePatch(
+val disableSentryPatch = patch(
     name = "Disable Sentry",
     description = "Empêche l'initialisation du SDK Sentry (crash reporting et télémétrie).",
     default = true
