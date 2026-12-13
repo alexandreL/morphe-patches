@@ -2,8 +2,8 @@ group = "app.asana"
 
 patches {
     about {
-        name = "Asana Rebel Patches"
-        description = "Patches for Asana Rebel"
+        name = "Alex Patches"
+        description = "Patches for Asana Rebel and Wim Hof Method"
         source = "git@github.com:alexandreL/morphe-patches.git"
         author = "Alex"
         contact = "na"
